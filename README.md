@@ -13,3 +13,14 @@ Run the demo in Google Colab (no setup required):
 ---
 
 ## 📂 Repo Structure
+pothole-detector/
+├── models/ # Folder for trained model weights (download from Google Drive)
+├── notebooks/ # Colab / Jupyter notebooks (training, inference, demo)
+├── src/ # Python scripts: dataset, model definition, training, inference
+├── scripts/ # Helper scripts (e.g., download model from Drive)
+├── examples/ # Sample images for testing inference
+├── README.md # This file
+├── USAGE.md # Instructions on how to use the repo
+├── MODEL_CARD.md # Information about the model, limitations, and intended use
+├── REQUIREMENTS.txt # Python dependencies
+└── .gitignore # Files/folders to ignore in Git
